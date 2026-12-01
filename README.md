@@ -399,6 +399,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for static project demos
 - **[Glitch](https://glitch.com/)** - Quick deployment for live project demonstrations <-- Deprecated
 - **[Netlify](https://www.netlify.com/)** - Easy hosting with CI/CD for participant projects
+- **[Simafri for Hackathons](https://www.simafri.com/en/free-vps-for-hackathons/)** - Free VPS with root SSH for every team, from 3 days before to 3 days after the event; organizers apply
 - **[Vercel](https://vercel.com/)** - One-click deployment for frontend project demos
 
 ---
