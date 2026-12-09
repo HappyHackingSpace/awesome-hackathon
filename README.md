@@ -380,6 +380,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Notion](https://www.notion.so/)** - Comprehensive workspace for organizing event information
 
 ### Participant Resources & Inspiration
+- **[Dapping](https://dapp.ing/hackathons)** - Crypto and AI hackathons listed next to grants and bounties, with participant and winner records issued by the organizer to each builder's profile
 - **[Evernote Design](https://evernote.design/)** - Curated design resources for participants
 - **[HACKERS](https://hackers.pocketplay.win/en/)** - Live Devpost hackathons and Kaggle competitions ranked by a transparent beginner score, with deadlines and first-timer guides
 - **[Kaggle Datasets](https://www.kaggle.com/datasets)** - Open datasets for data-driven projects
