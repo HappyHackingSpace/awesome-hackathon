@@ -75,6 +75,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Windsurf](https://codeium.com/windsurf)** - AI-powered code editor with real-time completion and suggestions
 
 ### APIs & Data Sources
+- **[AllRatesToday](https://allratestoday.com/open-api/)** - Exchange rate API: daily ECB reference rates for about 30 currencies with no key and CORS enabled, real-time rates for 160+ currencies with a free key
 - **[CoinGecko](https://www.coingecko.com/en/api/documentation)** - Cryptocurrency price, market, and developer/social data
 - **[CurlShot](https://curlshot.com/)** - Screenshot API: one GET request turns a URL into PNG, JPEG, WebP or PDF (POST for raw HTML), free plan of 100 screenshots/month
 - **[JsonPlaceholder](https://jsonplaceholder.typicode.com/)** - Fake online REST API for quick prototyping and testing
