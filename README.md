@@ -342,6 +342,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[GhidraMCP](https://github.com/LaurieWired/GhidraMCP)** - Model Context Protocol server for LLM reverse engineering
 - **[MCP-Hydra](https://github.com/HappyHackingSpace/mcp-hydra)** - Cybersecurity toolkit connecting AI assistants to security tools
 - **[MCP-Scan](https://github.com/invariantlabs-ai/mcp-scan)** - MCP Security Scanner
+- **[SF Tech Events (Luma)](https://github.com/KishSiva/luma-events-mcp)** - Free remote MCP server to find upcoming San Francisco hackathons and tech events from Luma by keyword, date and price, no API key (`https://rynelabs.com/luma/mcp`)
 
 ### Mobile Development
 - **[Expo (React Native)](https://expo.dev/)** - Fast setup for cross-platform mobile development
