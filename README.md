@@ -380,6 +380,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Notion](https://www.notion.so/)** - Comprehensive workspace for organizing event information
 
 ### Participant Resources & Inspiration
+- **[Creditable Post-Hackathon Worksheet](https://creditable.vc/guide/after-the-hackathon)** - A free seven-day plan to test a demo with real users and decide what to build next
 - **[Evernote Design](https://evernote.design/)** - Curated design resources for participants
 - **[HACKERS](https://hackers.pocketplay.win/en/)** - Live Devpost hackathons and Kaggle competitions ranked by a transparent beginner score, with deadlines and first-timer guides
 - **[Kaggle Datasets](https://www.kaggle.com/datasets)** - Open datasets for data-driven projects
