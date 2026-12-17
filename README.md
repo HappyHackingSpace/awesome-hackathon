@@ -393,6 +393,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[ElevenLabs](https://elevenlabs.io)** - AI audio platform for creating realistic speech
 - **[Google Slides](https://www.google.com/slides/about/)** - Collaborative presentation tool
 - **[LibreOffice Impress](https://www.libreoffice.org/discover/impress/)** - Free presentation creation tool
+- **[SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator)** - Free zero-upload browser calculator for demo video bitrate, file size limits, and FFmpeg export flags
 
 ### Project Management & Tracking
 - **[Miro](https://miro.com/)** - Interactive whiteboard for planning and visual collaboration
