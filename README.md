@@ -340,6 +340,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 ### MCP Servers/Tools
 - **[GhidraMCP](https://github.com/LaurieWired/GhidraMCP)** - Model Context Protocol server for LLM reverse engineering
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp, 6 clinical tools), 5 Agent Skills, and 41 free clinical/nutrition calculators across 15 languages
 - **[MCP-Hydra](https://github.com/HappyHackingSpace/mcp-hydra)** - Cybersecurity toolkit connecting AI assistants to security tools
 - **[MCP-Scan](https://github.com/invariantlabs-ai/mcp-scan)** - MCP Security Scanner
 
