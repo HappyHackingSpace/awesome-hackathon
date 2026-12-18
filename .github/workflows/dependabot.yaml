@@ -14,3 +14,5 @@ jobs:
   auto-merge:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
     uses: HappyHackingSpace/actions/.github/workflows/dependabot-auto-merge.yaml@v1
+    with:
+      runs-on: hhs
