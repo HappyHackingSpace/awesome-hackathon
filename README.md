@@ -329,6 +329,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Scrollbar.app](https://scrollbar.app)** - Simple CSS scrollbar editor
 - **[Tailwind CSS Color Generator](https://uicolors.app/create)** - Generate Tailwind CSS color shades
 - **[Vercel OG Image Playground](https://og-playground.vercel.app)** - Generate Open Graph images
+- **[WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator)** - Preview curved text and copy editable inline SVG for prototypes
 
 ### Inspiration & Ideas
 - **[CodeTrendy](https://codetrendy.com/)** - Curated directory of newly launched startups, SaaS and AI tools to browse for project ideas, with a free read-only MCP server
