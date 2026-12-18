@@ -285,6 +285,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Figma](https://www.figma.com/)** - Free vector graphics editor with collaborative editing
 - **[FireAlpaca](http://firealpaca.com/)** - Free digital painting software for Mac and Windows
 - **[GIMP](https://www.gimp.org/)** - Free and Open Source Image Editor
+- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** - 1,000 ready-to-use GLSL ES 3.00 / WebGL2 shader studies (terrain, water, sky, fire, smoke, materials) to drop into game and demo visuals
 - **[Inkscape](https://inkscape.org/)** - Free and open source vector graphics editor
 - **[Krita](https://krita.org/)** - Professional free and open source painting program
 - **[Lospec Pixel Editor](https://lospec.com/pixel-editor/)** - Free pixel art program in your web browser
@@ -293,6 +294,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[PiskelApp](https://www.piskelapp.com/)** - Free online editor for animated sprites & pixel art
 - **[Pixelorama](https://github.com/Orama-Interactive/Pixelorama)** - Free and open source pixel art editor with Godot-Engine
 - **[Pyxel Edit](https://pyxeledit.com/)** - Pixel art drawing application designed for working with tiles
+- **[Shader Skills](https://github.com/gokayfem/shader-skills)** - Agent skill for writing, debugging and optimizing GLSL/WebGL2 shaders, with a tested function library, bundler and checker
 - **[ZBrush](https://pixologic.com/zbrush/trial/)** - Industry standard for digital sculpting and painting
 
 #### Color & Design Resources
