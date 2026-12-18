@@ -230,6 +230,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 #### UI Libraries
 - **[Cult UI](https://www.cult-ui.com)** - Ready-to-use React components, Shadcn compatible
 - **[Magic UI](https://magicui.design)** - 50+ free animated components for React and TypeScript
+- **[ReUI](https://reui.io/)** - ReUI is an open-source component library for the shadcn/ui ecosystem.
 - **[Shadcn UI](https://ui.shadcn.com/)** - Beautifully designed components made with Tailwind CSS
 
 ### Game Development
