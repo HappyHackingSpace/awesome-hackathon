@@ -62,29 +62,28 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 ### AI & Machine Learning
 - **[Google Colab](https://colab.research.google.com/)** - Free Jupyter notebook with GPU support for quick prototyping of ML models
 - **[Hugging Face Transformers](https://huggingface.co/docs/transformers/)** - Pre-trained NLP models, no need to train from scratch
-- **[IBM Watson AI](https://www.ibm.com/cloud/watson)** - NLP, vision, and language tools with free tier for basic tasks
+- **[IBM watsonx](https://www.ibm.com/watsonx)** - IBM's AI platform with foundation models, NLP, and vision tools; free trial available
 - **[Replicate](https://replicate.com/)** - Run and fine-tune open-source models. Deploy custom models at scale
-- **[RunwayML](https://runwayml.com/)** - No-code tool for computer vision, quickly deploys AI models for images or videos
+- **[Runway](https://runway.com/)** - No-code tool for computer vision, quickly deploys AI models for images or videos
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** - Train image, sound, and pose models in the browser without code
 
 ### AI Development Tools
 - **[Bolt](https://bolt.new/)** - AI-powered web development agent for full-stack applications in browser
-- **[Claude Code](https://docs.anthropic.com/en/docs/claude-code)** - Agentic coding tool from Anthropic that operates in the terminal
+- **[Claude Code](https://code.claude.com/docs/en/overview)** - Agentic coding tool from Anthropic that operates in the terminal
 - **[Cursor](https://www.cursor.com/)** - AI-powered integrated development environment with advanced features
 - **[GitHub Copilot](https://github.com/features/copilot)** - AI pair programmer that suggests code completions and entire functions
-- **[Windsurf](https://codeium.com/windsurf)** - AI-powered code editor with real-time completion and suggestions
+- **[Windsurf](https://windsurf.com/)** - AI-powered code editor with real-time completion and suggestions
 
 ### APIs & Data Sources
 - **[AllRatesToday](https://allratestoday.com/open-api/)** - Exchange rate API: daily ECB reference rates for about 30 currencies with no key and CORS enabled, real-time rates for 160+ currencies with a free key
-- **[CoinGecko](https://www.coingecko.com/en/api/documentation)** - Cryptocurrency price, market, and developer/social data
+- **[CoinGecko](https://docs.coingecko.com/)** - Cryptocurrency price, market, and developer/social data
 - **[CurlShot](https://curlshot.com/)** - Screenshot API: one GET request turns a URL into PNG, JPEG, WebP or PDF (POST for raw HTML), free plan of 100 screenshots/month
 - **[Free LLM API Hub](https://freellmapihub.com/)** - Dated, sourced list of 60+ free LLM and AI APIs (text, speech, OCR, embeddings), filterable by no-card and commercial use
 - **[JsonPlaceholder](https://jsonplaceholder.typicode.com/)** - Fake online REST API for quick prototyping and testing
 - **[Mapbox](https://www.mapbox.com/)** - Easy-to-use maps and geolocation service with generous free tier
 - **[Mockaroo](https://www.mockaroo.com/)** - Generate up to 1,000 rows of test data in multiple formats
-- **[Mocky](https://mocky.io/)** - Tool for generating custom mock APIs
 - **[NewsAPI](https://newsapi.org/)** - Free access to recent news data from various sources
-- **[OpenAI API](https://platform.openai.com/docs/introduction)** - Pre-built NLP models for text generation and understanding
+- **[OpenAI API](https://developers.openai.com/api/docs)** - Pre-built NLP models for text generation and understanding
 - **[RapidAPI](https://rapidapi.com/)** - API marketplace to quickly find and test external APIs
 - **[SheetDB](https://sheetdb.io/)** - Turns Google Sheets into a REST API for quick MVP data handling
 - **[Swagger UI](https://swagger.io/)** - Tool for automatically documenting and testing REST APIs
@@ -92,7 +91,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 ### Authentication & User Management
 - **[Auth0](https://auth0.com/)** - Authentication service with social and passwordless login support
-- **[Clerk.dev](https://clerk.dev/)** - Drop-in authentication and user management with easy MVP setup
+- **[Clerk](https://clerk.com/)** - Drop-in authentication and user management with easy MVP setup
 - **[Firebase Anonymous Auth](https://firebase.google.com/docs/auth/web/anonymous-auth)** - Quick setup for user tracking without full sign-up
 - **[Firebase Auth](https://firebase.google.com/products/auth)** - Simple authentication with social login support
 - **[Magic Link](https://magic.link/)** - Passwordless login with email, frictionless user authentication
@@ -111,13 +110,12 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 ### Blockchain & Web3
 - **[Alchemy](https://www.alchemy.com/)** - Easy-to-use platform for blockchain APIs and developer tools
 - **[Infura](https://infura.io/)** - API for connecting to Ethereum blockchain with free transactions
-- **[MetaMask](https://metamask.io/)** - Browser extension for managing blockchain wallets and DApps
-- **[Moralis](https://moralis.io/)** - Web3 backend with APIs, user authentication, and data storage
+- **[MetaMask](https://metamask.com/)** - Browser extension for managing blockchain wallets and DApps
+- **[Moralis](https://moralis.com/)** - Web3 backend with APIs, user authentication, and data storage
 - **[Remix IDE](https://remix.ethereum.org/)** - Browser-based Solidity IDE for smart contracts
 
 ### Browser Extensions & Dev Tools
 - **[ColorZilla](https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)** - Advanced Eyedropper, Color Picker, Gradient Generator
-- **[CSSViewer](https://chromewebstore.google.com/detail/cssviewer/ggfgijbpiheegefliciemofobhmofgce)** - Simple CSS property viewer
 - **[React Developer Tools](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)** - React debugging tools for Chrome
 - **[WhatFont](https://chromewebstore.google.com/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)** - Easiest way to identify fonts on web pages
 
@@ -127,7 +125,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration tool for documentation
 - **[Idea Boost](https://ideaboost.dev/)** - Free browser-based tool for hackathon teams to go from problems to a chosen idea with sticky notes, How Might We questions and dot voting (English/Japanese)
 - **[Miro](https://miro.com/)** - Interactive whiteboard for brainstorming and visual planning
-- **[Notion](https://www.notion.so/)** - Workspace for organizing notes, ideas, and tasks
+- **[Notion](https://www.notion.com/)** - Workspace for organizing notes, ideas, and tasks
 - **[Slack](https://slack.com/)** - Communication tool with channels for team coordination
 - **[Trello](https://trello.com/)** - Kanban-style board for task tracking
 
@@ -138,7 +136,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Nmap](https://nmap.org/)** - Network discovery and security auditing tool
 - **[Nuclei](https://docs.projectdiscovery.io/tools/nuclei/overview)** - Open-source vulnerability scanner
 - **[OWASP ZAP](https://www.zaproxy.org/)** - Open-source web application security scanner
-- **[Sqlmap](http://sqlmap.org/)** - Penetration testing tool for SQL injection detection
+- **[Sqlmap](https://sqlmap.org/)** - Penetration testing tool for SQL injection detection
 - **[Sudomy](https://github.com/Screetsec/Sudomy)** - Subdomain enumeration tool for reconnaissance
 - **[VibeShield](https://vibe-checker.appwrite.network)** - Free read-only 116-check pre-launch security scanner for hackathon web apps covering client JS secret leaks, security headers, and Supabase/Firebase exposure
 - **[Wfuzz](https://github.com/xmendez/wfuzz)** - Web application fuzz testing CLI tool
@@ -151,11 +149,11 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Google BigQuery Sandbox](https://cloud.google.com/bigquery/docs/sandbox)** - Free data warehouse with SQL
 - **[Kaggle Datasets](https://www.kaggle.com/datasets)** - Access open datasets for data-driven MVPs
 - **[Looker Studio](https://lookerstudio.google.com/)** - Free data visualization for dashboards
-- **[Pandas Profiling](https://pandas-profiling.ydata.ai/)** - Auto-generate data analysis reports
+- **[Pandas Profiling (ydata-profiling)](https://docs.profiling.ydata.ai/)** - Auto-generate data analysis reports
 
 ### Data Visualization
 - **[Chart.js](https://www.chartjs.org/)** - Lightweight JavaScript library for frontend charts
-- **[Draw.io](https://www.diagrams.net/)** - Open-source diagramming tool with Google Drive integration
+- **[Draw.io](https://www.drawio.com/)** - Open-source diagramming tool with Google Drive integration
 - **[Google Charts](https://developers.google.com/chart)** - Simple API for website data visualizations
 - **[Plotly](https://plotly.com/)** - Interactive graphing for data visualization in Python
 - **[Tableau Public](https://public.tableau.com/)** - Free version for interactive, shareable dashboards
@@ -174,7 +172,6 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Cloudflare Workers](https://developers.cloudflare.com/workers/)** - Serverless compute at the edge
 - **[deed.page](https://deed.page/)** - Publish a static demo to a permanent HTTPS URL with one `curl` PUT, no account; free plan, MCP server for AI agents
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for static websites
-- **[Glitch](https://glitch.com/)** - In-browser IDE for deploying Node.js apps instantly
 - **[Google Cloud Functions Free Tier](https://cloud.google.com/functions/pricing)** - Serverless functions
 - **[Netlify](https://www.netlify.com/)** - Free static hosting with CI/CD from GitHub
 - **[Prisma Compute](https://www.prisma.io/compute)** - Host TypeScript apps next to Prisma Postgres, 1M requests/month free
@@ -189,12 +186,11 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Excalidraw](https://excalidraw.com/)** - Collaborative whiteboard for sketch-style diagrams
 - **[Figma](https://www.figma.com/)** - Collaborative design tool for wireframes and prototypes
 - **[GIMP](https://www.gimp.org/)** - Open-source image editor comparable to Photoshop
-- **[InVision Freehand](https://www.invisionapp.com/freehand)** - Digital whiteboard for brainstorming
 - **[Kdenlive](https://kdenlive.org/)** - Professional-grade, open-source video editor
 - **[LibreOffice](https://www.libreoffice.org/)** - Free, open-source office suite alternative
 - **[Pixilart](https://www.pixilart.com/)** - Free browser-based pixel art app
 - **[ProtoPie](https://www.protopie.io/)** - Intuitive prototyping tool for interactive mockups
-- **[v0](https://v0.dev/)** - Powerful tool for generating high-quality UIs and code
+- **[v0](https://v0.app/)** - Powerful tool for generating high-quality UIs and code
 - **[Whimsical](https://whimsical.com/)** - Drag-and-drop wireframing tool for quick prototyping
 
 ### Design Resources
@@ -204,10 +200,10 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 #### Icons
 - **[FaviconDL](https://favicondl.com/)** - Free favicon extractor and no-key API: extract available ICO/PNG/SVG/Apple touch icons and preserve their original size when possible
-- **[Geist Icons](https://geist-ui.dev/en-us/components/icons)** - Collection of icons used across Vercel products
+- **[Geist Icons](https://github.com/geist-org/icons)** - Collection of icons used across Vercel products
 - **[Lucide Icons](https://lucide.dev/)** - Beautiful & consistent icon toolkit by the community
 - **[Phosphor Icons](https://phosphoricons.com/)** - Versatile icon family for interfaces and diagrams
-- **[Radix Icons](https://icons.radix-ui.com/)** - Open-source component library for development
+- **[Radix Icons](https://www.radix-ui.com/icons)** - Open-source component library for development
 - **[SVGicons](https://svgicons.com/)** - Search and preview open-source SVG icon sets, with copyable SVG and per-set license information
 
 #### Illustrations
@@ -215,14 +211,14 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[404 Illustrations (Kapwing)](https://www.kapwing.com/404-illustrations)** - Hand-crafted collection for 404 pages
 - **[Humaaans](https://www.humaaans.com)** - Mix-&-match illustrations of people
 - **[Open Peeps](https://www.openpeeps.com)** - Hand-drawn illustration library of people scenes
-- **[Popsy](https://popsy.co/illustrations)** - Biggest free Notion illustration set
+- **[Popsy](https://popsy.co/)** - Biggest free Notion illustration set
 - **[SVG Illustrations](https://lukaszadam.com/illustrations)** - Free SVG Illustrations
 
 ### Frontend Development
 - **[Bootstrap](https://getbootstrap.com/)** - CSS framework with pre-designed responsive components
 - **[Next.js](https://nextjs.org/)** - Powers high-quality web apps leveraging React capabilities
 - **[Parcel](https://parceljs.org/)** - Zero-config bundler for quick app setup
-- **[React](https://reactjs.org/)** - JavaScript library with reusable components
+- **[React](https://react.dev/)** - JavaScript library with reusable components
 - **[SvelteKit](https://svelte.dev/)** - Fast and lightweight framework with minimal boilerplate
 - **[Tailwind CSS](https://tailwindcss.com/)** - Utility-based CSS framework for quick styling
 - **[Vue.js](https://vuejs.org/)** - Lightweight, beginner-friendly framework for dynamic UIs
@@ -236,7 +232,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 #### Game Engines
 - **[Construct 3](https://www.construct.net/en)** - No-code game development platform with a free tier for building prototypes
-- **[Game Maker Studio](https://www.yoyogames.com/gamemaker)** - GameMaker Studio 2 is the latest and greatest incarnation of GameMaker
+- **[GameMaker](https://gamemaker.io/)** - GameMaker Studio 2 is the latest and greatest incarnation of GameMaker
 - **[GDevelop](https://gdevelop.io/)** - No-code game creation tool with fast setup, suitable for quick prototypes
 - **[Godot](https://godotengine.org/)** - Open-source game engine, perfect for lightweight 2D and 3D games
 - **[Heaps](https://heaps.io/)** - Mature cross platform graphics engine designed for high performance games
@@ -255,7 +251,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[PyGame](https://www.pygame.org/)** - Free set of python modules designed for writing video games
 
 #### Game Development Tools
-- **[Clickteam Fusion](https://www.clickteam.com/clickteam-fusion-2-5-free-edition)** - Easy to use game engine for beginners
+- **[Clickteam Fusion](https://www.clickteam.com/clickteam-fusion-2-5)** - Easy to use game engine for beginners
 - **[gbdk-2020](https://github.com/gbdk-2020/gbdk-2020)** - A C compiler, assembler, linker and set of libraries for the Z80
 - **[LDtk](https://ldtk.io/)** - A fast, free, open source 2D level editor from the director of Dead Cells
 - **[Tiled](https://www.mapeditor.org/)** - Free, easy to use and flexible level editor for creating 2D tile maps
@@ -269,7 +265,6 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[BeepBox](https://www.beepbox.co)** - Online tool for sketching and sharing instrumental melodies
 - **[bfxr](https://www.bfxr.net/)** - Flash + AIR sound effects generator
 - **[Bosca Ceoil](https://boscaceoil.net/)** - Free, easy to use tool for creating music
-- **[cgMusic](http://maciej.codeminion.com/2008/05/cgmusic-computers-create-music/)** - Generate music with a certain level of quality
 - **[Famistudio](https://famistudio.org/)** - Very simple music editor for the SNES
 - **[LMMS](https://lmms.io/)** - Free cross-platform alternative to commercial programs like FL Studio
 - **[MuseScore](https://musescore.org/)** - Create, play and print beautiful sheet music
@@ -283,7 +278,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Blender](https://www.blender.org/)** - Open source 3D creation, free to use for any purpose
 - **[BulkPicTools](https://bulkpictools.com/)** - Free browser-based bulk image processor. Compress, convert (HEIC/WebP/AVIF/PNG/JPG), resize, crop, and watermark 1,000+ images at once — no upload, no account, works offline. Perfect for quickly optimizing demo screenshots and pitch deck assets.
 - **[Figma](https://www.figma.com/)** - Free vector graphics editor with collaborative editing
-- **[FireAlpaca](http://firealpaca.com/)** - Free digital painting software for Mac and Windows
+- **[FireAlpaca](https://firealpaca.com/)** - Free digital painting software for Mac and Windows
 - **[GIMP](https://www.gimp.org/)** - Free and Open Source Image Editor
 - **[Inkscape](https://inkscape.org/)** - Free and open source vector graphics editor
 - **[Krita](https://krita.org/)** - Professional free and open source painting program
@@ -298,10 +293,9 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 #### Color & Design Resources
 - **[Autodraw](https://www.autodraw.com/)** - Online tool to predict the placeholder images you need
 - **[BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/)** - Free online pixel font editor
-- **[Easy Releasy](https://jannikboysen.itch.io/easy-releasy)** - Template pack to create itch.io pages
+- **[Easy Releasy](https://lemoncosmos.itch.io/easy-releasy)** - Template pack to create itch.io pages
 - **[Flat UI Colors 2](https://flatuicolors.com/)** - 280 handpicked colors split into 13 palettes
 - **[Lospec Color Palette](https://lospec.com/palette-list)** - Searchable collection of palettes for pixel art
-- **[Removebg](https://www.remove.bg/)** - Remove backgrounds automatically in 5 seconds
 - **[Smart upscaler](https://icons8.com/upscaler)** - Enlarge and enhance images automatically using AI
 - **[ZzArt](https://zzart.3d2k.com/)** - Evolve HD textures for use in your games
 - **[ZzSprite](https://killedbyapixel.github.io/ZzSprite/)** - Procedurally generate tiny pixel art sprites
@@ -313,13 +307,12 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Pomofocus](https://pomofocus.io/)** - Combines tasks with a pomodoro timer
 - **[PureRef](https://www.pureref.com/)** - Free stand-alone program that keeps track of your reference images
 - **[Toggl Track](https://toggl.com/track/)** - Free time tracking for any workflow
-- **[TomatoTimer](https://tomato-timer.com/)** - A pomodoro timer that is dead easy to use
+- **[TomatoTimer](https://www.toptal.com/project-managers/tomato-timer)** - A pomodoro timer that is dead easy to use
 
 #### Game Hosting & Marketing
-- **[Chronolapse](https://www.chronolapse.com/)** - Easily create your own timelapse videos
 - **[DeepMotion](https://www.deepmotion.com/)** - Text to 3D animation and Video to 3D animation app
 - **[itch.io](https://itch.io/)** - Simple way to share indie games online for free
-- **[Screen2Gif](https://www.screentogif.com/)** - Screen, webcam and sketchboard recorder with gif export
+- **[ScreenToGif](https://github.com/NickeManarin/ScreenToGif)** - Screen, webcam and sketchboard recorder with gif export
 - **[Stability.ai](https://stability.ai/)** - For stable models
 
 ### Generators & Snippets
@@ -335,7 +328,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Evernote Design](https://evernote.design/)** - All-in-one bookmark links for designers
 - **[Saaspo](https://saaspo.com/)** - Best SaaS web design inspiration
 - **[saasui.design](https://saasui.design/)** - Top-tier SaaS application designs showcase
-- **[SCRNSHTS](https://scrnshts.club/)** - Hand-picked collection of app store design screenshots
+- **[ScreensDesign (formerly SCRNSHTS)](https://screensdesign.com/store-screenshots/)** - Hand-picked collection of app store design screenshots
 - **[Unarkhive](https://unarkhive.com/)** - Curated links across various categories, updated daily
 
 ### LLM Models/Tools/Services
@@ -365,7 +358,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 ### VPN & Privacy
 - **[1.1.1.1](https://one.one.one.one)** - Free, public DNS resolver from Cloudflare and APNIC
-- **[BrowsecVPN](https://browsec.com/en/=and)** - Free Chrome/Mozilla VPN Extension
+- **[BrowsecVPN](https://browsec.com/en/)** - Free Chrome/Mozilla VPN Extension
 - **[ProtonVPN](https://protonvpn.com)** - Free VPN for Win/Mac/Linux
 - **[TouchVPN](https://www.touchvpn.net)** - Free Chrome/Mozilla VPN Extension
 
@@ -380,7 +373,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 ### Event Documentation & Collaboration
 - **[Coda](https://coda.io/)** - Document tool for project tracking and event organization
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration for documentation
-- **[Notion](https://www.notion.so/)** - Comprehensive workspace for organizing event information
+- **[Notion](https://www.notion.com/)** - Comprehensive workspace for organizing event information
 
 ### Participant Resources & Inspiration
 - **[Evernote Design](https://evernote.design/)** - Curated design resources for participants
@@ -391,7 +384,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 ### Presentation & Demo Tools
 - **[Canva](https://www.canva.com/)** - Easy-to-use design tool for presentation templates
 - **[ElevenLabs](https://elevenlabs.io)** - AI audio platform for creating realistic speech
-- **[Google Slides](https://www.google.com/slides/about/)** - Collaborative presentation tool
+- **[Google Slides](https://workspace.google.com/products/slides/)** - Collaborative presentation tool
 - **[LibreOffice Impress](https://www.libreoffice.org/discover/impress/)** - Free presentation creation tool
 
 ### Project Management & Tracking
@@ -400,7 +393,6 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 ### Quick Deployment & Hosting for Demos
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for static project demos
-- **[Glitch](https://glitch.com/)** - Quick deployment for live project demonstrations <-- Deprecated
 - **[Netlify](https://www.netlify.com/)** - Easy hosting with CI/CD for participant projects
 - **[Simafri for Hackathons](https://www.simafri.com/en/free-vps-for-hackathons/)** - Free VPS with root SSH for every team, from 3 days before to 3 days after the event; organizers apply
 - **[Vercel](https://vercel.com/)** - One-click deployment for frontend project demos
