@@ -3,6 +3,8 @@
   <img src="img/banner.png" alt="Awesome Hackathon" width="1280" />
 </p>
 
+English · [Kurmancî](README.kmr.md)
+
 Tools and resources to help you build, design, and win hackathons! 🏆
 
 ## Table of Contents
