@@ -174,7 +174,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Cloudflare Workers](https://developers.cloudflare.com/workers/)** - Serverless compute at the edge
 - **[deed.page](https://deed.page/)** - Publish a static demo to a permanent HTTPS URL with one `curl` PUT, no account; free plan, MCP server for AI agents
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for static websites
-- **[Glitch](https://glitch.com/)** - In-browser IDE for deploying Node.js apps instantly
+- **[Glitch](https://glitch.com/)** - In-browser IDE for deploying Node.js apps instantly <-- Deprecated
 - **[Google Cloud Functions Free Tier](https://cloud.google.com/functions/pricing)** - Serverless functions
 - **[Netlify](https://www.netlify.com/)** - Free static hosting with CI/CD from GitHub
 - **[Prisma Compute](https://www.prisma.io/compute)** - Host TypeScript apps next to Prisma Postgres, 1M requests/month free
