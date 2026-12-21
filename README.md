@@ -219,6 +219,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Open Peeps](https://www.openpeeps.com)** - Hand-drawn illustration library of people scenes
 - **[Popsy](https://popsy.co/illustrations)** - Biggest free Notion illustration set
 - **[SVG Illustrations](https://lukaszadam.com/illustrations)** - Free SVG Illustrations
+- **[PencilTale](https://penciltale.in)** - Free hand-drawn pencil illustrations for websites and apps, recolorable to your brand colors and downloadable as transparent PNG/WebP with no account or attribution required
 
 ### Frontend Development
 - **[Bootstrap](https://getbootstrap.com/)** - CSS framework with pre-designed responsive components
