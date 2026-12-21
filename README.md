@@ -309,6 +309,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[ZzSprite](https://killedbyapixel.github.io/ZzSprite/)** - Procedurally generate tiny pixel art sprites
 
 #### Game Design & Management
+- **[Kiri](https://project-kiri.com/timer/pomodoro)** - Free browser timer with a task list and brown noise for timed coding or design sprints
 - **[Lunacy](https://icons8.com/lunacy)** - Free design alternative to Figma
 - **[Machinations](https://machinations.io/)** - Free online tool to prototype the internal economy of your game
 - **[Miro](https://miro.com/)** - Free online tool with infinite canvas to sketch and design prototypes
