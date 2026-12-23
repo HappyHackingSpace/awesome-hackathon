@@ -338,6 +338,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Saaspo](https://saaspo.com/)** - Best SaaS web design inspiration
 - **[saasui.design](https://saasui.design/)** - Top-tier SaaS application designs showcase
 - **[SCRNSHTS](https://scrnshts.club/)** - Hand-picked collection of app store design screenshots
+- **[SitePatent](https://sitepatent.com/)** - Directory of screened startups, tools and online products, sorted by category and tech stack, with alternatives pages that show what already exists in a space
 - **[Unarkhive](https://unarkhive.com/)** - Curated links across various categories, updated daily
 
 ### LLM Models/Tools/Services
