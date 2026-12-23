@@ -189,6 +189,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[APPLORE](https://applore.app/app-icon-generator)** - Free app icon export in every iOS, Android and web size, no sign-up
 - **[Blender](https://www.blender.org/)** - Free and open-source 3D computer graphics software
 - **[Canva](https://www.canva.com/)** - Simple design tool with templates for mockups and presentations
+- **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)** - Free native Rust desktop interface design editor with local .fig support, 8-target Dev Mode code export, and a 39-tool MCP server for coding agents (source-available, PolyForm Shield)
 - **[Excalidraw](https://excalidraw.com/)** - Collaborative whiteboard for sketch-style diagrams
 - **[Figma](https://www.figma.com/)** - Collaborative design tool for wireframes and prototypes
 - **[GIMP](https://www.gimp.org/)** - Open-source image editor comparable to Photoshop
