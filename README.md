@@ -381,6 +381,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Slack](https://slack.com/)** - Organized channels for team coordination and announcements
 
 ### Event Documentation & Collaboration
+- **[Certificats Minute](https://certificats.hostpilote.com/?ref=gh-awesome-hackathon-hhs)** - Batch participation certificate PDFs from a pasted list of names, free watermarked sample of up to 10, no account (paid batch for the full set)
 - **[Coda](https://coda.io/)** - Document tool for project tracking and event organization
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration for documentation
 - **[Notion](https://www.notion.so/)** - Comprehensive workspace for organizing event information
