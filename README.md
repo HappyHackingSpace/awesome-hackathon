@@ -3,6 +3,8 @@
   <img src="img/banner.png" alt="Awesome Hackathon" width="1280" />
 </p>
 
+English · [Kurmancî](README.kmr.md)
+
 Tools and resources to help you build, design, and win hackathons! 🏆
 
 ## Table of Contents
@@ -72,11 +74,14 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Claude Code](https://docs.anthropic.com/en/docs/claude-code)** - Agentic coding tool from Anthropic that operates in the terminal
 - **[Cursor](https://www.cursor.com/)** - AI-powered integrated development environment with advanced features
 - **[GitHub Copilot](https://github.com/features/copilot)** - AI pair programmer that suggests code completions and entire functions
+- **[Taskade Genesis](https://www.taskade.com/create)** - AI app builder that turns one prompt into a running app, in a workspace for projects, AI agents and automations
 - **[Windsurf](https://codeium.com/windsurf)** - AI-powered code editor with real-time completion and suggestions
 
 ### APIs & Data Sources
+- **[AllRatesToday](https://allratestoday.com/open-api/)** - Exchange rate API: daily ECB reference rates for about 30 currencies with no key and CORS enabled, real-time rates for 160+ currencies with a free key
 - **[CoinGecko](https://www.coingecko.com/en/api/documentation)** - Cryptocurrency price, market, and developer/social data
 - **[CurlShot](https://curlshot.com/)** - Screenshot API: one GET request turns a URL into PNG, JPEG, WebP or PDF (POST for raw HTML), free plan of 100 screenshots/month
+- **[Free LLM API Hub](https://freellmapihub.com/)** - Dated, sourced list of 60+ free LLM and AI APIs (text, speech, OCR, embeddings), filterable by no-card and commercial use
 - **[GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)** - YouTube transcripts as JSON with timestamps, plus video search and channel or playlist video lists over REST or MCP, 100 free credits on sign-up
 - **[JsonPlaceholder](https://jsonplaceholder.typicode.com/)** - Fake online REST API for quick prototyping and testing
 - **[Mapbox](https://www.mapbox.com/)** - Easy-to-use maps and geolocation service with generous free tier
@@ -124,6 +129,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Coda](https://coda.io/)** - Document tool blending text and tables for project tracking
 - **[Discord](https://discord.com/)** - Voice, video, and chat communication for team discussions
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration tool for documentation
+- **[Idea Boost](https://ideaboost.dev/)** - Free browser-based tool for hackathon teams to go from problems to a chosen idea with sticky notes, How Might We questions and dot voting (English/Japanese)
 - **[Miro](https://miro.com/)** - Interactive whiteboard for brainstorming and visual planning
 - **[Notion](https://www.notion.so/)** - Workspace for organizing notes, ideas, and tasks
 - **[Slack](https://slack.com/)** - Communication tool with channels for team coordination
@@ -138,6 +144,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[OWASP ZAP](https://www.zaproxy.org/)** - Open-source web application security scanner
 - **[Sqlmap](http://sqlmap.org/)** - Penetration testing tool for SQL injection detection
 - **[Sudomy](https://github.com/Screetsec/Sudomy)** - Subdomain enumeration tool for reconnaissance
+- **[VibeShield](https://vibe-checker.appwrite.network)** - Free read-only 116-check pre-launch security scanner for hackathon web apps covering client JS secret leaks, security headers, and Supabase/Firebase exposure
 - **[Wfuzz](https://github.com/xmendez/wfuzz)** - Web application fuzz testing CLI tool
 - **[Wireshark](https://www.wireshark.org/)** - Network protocol analyzer for debugging
 
@@ -399,6 +406,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for static project demos
 - **[Glitch](https://glitch.com/)** - Quick deployment for live project demonstrations <-- Deprecated
 - **[Netlify](https://www.netlify.com/)** - Easy hosting with CI/CD for participant projects
+- **[Simafri for Hackathons](https://www.simafri.com/en/free-vps-for-hackathons/)** - Free VPS with root SSH for every team, from 3 days before to 3 days after the event; organizers apply
 - **[Vercel](https://vercel.com/)** - One-click deployment for frontend project demos
 
 ---
