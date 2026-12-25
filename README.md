@@ -323,7 +323,6 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 ### Generators & Snippets
 - **[bg.ibelick](https://bg.ibelick.com)** - Collection of modern background snippets
 - **[Gradiently](https://gradienty.codes)** - Tailwind Gradient Generator for stunning visuals
-- **[Haikei](https://app.haikei.app)** - Web-based tool to generate unique SVG design assets
 - **[Scrollbar.app](https://scrollbar.app)** - Simple CSS scrollbar editor
 - **[Tailwind CSS Color Generator](https://uicolors.app/create)** - Generate Tailwind CSS color shades
 - **[Vercel OG Image Playground](https://og-playground.vercel.app)** - Generate Open Graph images
