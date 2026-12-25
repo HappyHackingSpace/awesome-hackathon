@@ -1,0 +1,5 @@
+[files]
+extend-exclude = ["README.kmr.md"]
+
+[default.extend-words]
+Canva = "Canva"
