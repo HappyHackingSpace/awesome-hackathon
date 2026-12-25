@@ -65,6 +65,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Google Colab](https://colab.research.google.com/)** - Free Jupyter notebook with GPU support for quick prototyping of ML models
 - **[Hugging Face Transformers](https://huggingface.co/docs/transformers/)** - Pre-trained NLP models, no need to train from scratch
 - **[IBM watsonx](https://www.ibm.com/watsonx)** - IBM's AI platform with foundation models, NLP, and vision tools; free trial available
+- **[Magic Hour](https://magichour.ai/)** - Browser-based AI video, image, and audio platform with free starter credits, REST API, SDKs, and MCP server for rapid demos
 - **[Replicate](https://replicate.com/)** - Run and fine-tune open-source models. Deploy custom models at scale
 - **[Runway](https://runway.com/)** - No-code tool for computer vision, quickly deploys AI models for images or videos
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** - Train image, sound, and pose models in the browser without code
