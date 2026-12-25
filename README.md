@@ -90,6 +90,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[OpenAI API](https://developers.openai.com/api/docs)** - Pre-built NLP models for text generation and understanding
 - **[RapidAPI](https://rapidapi.com/)** - API marketplace to quickly find and test external APIs
 - **[SheetDB](https://sheetdb.io/)** - Turns Google Sheets into a REST API for quick MVP data handling
+- **[SportScore API](https://sportscore.com/developers/)** - Live scores, fixtures and results for football, basketball, tennis and cricket as JSON, no key or sign-up, CORS enabled, free with a visible "Powered by SportScore" link
 - **[Swagger UI](https://swagger.io/)** - Tool for automatically documenting and testing REST APIs
 - **[Twilio](https://www.twilio.com/)** - Simple API for sending SMS and making calls, free trial with credits
 
