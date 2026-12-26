@@ -391,6 +391,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[ElevenLabs](https://elevenlabs.io)** - AI audio platform for creating realistic speech
 - **[Google Slides](https://workspace.google.com/products/slides/)** - Collaborative presentation tool
 - **[LibreOffice Impress](https://www.libreoffice.org/discover/impress/)** - Free presentation creation tool
+- **[Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/)** - Free Chrome extension and browser countdown timer for keeping hackathon pitches and Google Slides demos on time without sign-up
 
 ### Project Management & Tracking
 - **[Miro](https://miro.com/)** - Interactive whiteboard for planning and visual collaboration
