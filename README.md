@@ -113,6 +113,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 ### Blockchain & Web3
 - **[Alchemy](https://www.alchemy.com/)** - Easy-to-use platform for blockchain APIs and developer tools
+- **[Carbium](https://carbium.sh)** - Solana RPC, WebSocket and swap quote API with a free plan; quotes work without a key at 30 calls a minute per IP address
 - **[Infura](https://infura.io/)** - API for connecting to Ethereum blockchain with free transactions
 - **[MetaMask](https://metamask.com/)** - Browser extension for managing blockchain wallets and DApps
 - **[Moralis](https://moralis.com/)** - Web3 backend with APIs, user authentication, and data storage
