@@ -73,6 +73,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Bolt](https://bolt.new/)** - AI-powered web development agent for full-stack applications in browser
 - **[Claude Code](https://code.claude.com/docs/en/overview)** - Agentic coding tool from Anthropic that operates in the terminal
 - **[Cursor](https://www.cursor.com/)** - AI-powered integrated development environment with advanced features
+- **[Depot Sandboxes](https://depot.dev/docs/sandboxes/overview)** - Cloud Linux machines for running code, tests and AI agents, with Docker and a TypeScript SDK in beta; free for 7 days, no credit card
 - **[GitHub Copilot](https://github.com/features/copilot)** - AI pair programmer that suggests code completions and entire functions
 - **[Taskade Genesis](https://www.taskade.com/create)** - AI app builder that turns one prompt into a running app, in a workspace for projects, AI agents and automations
 - **[Windsurf](https://windsurf.com/)** - AI-powered code editor with real-time completion and suggestions
