@@ -386,6 +386,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[HACKERS](https://hackers.pocketplay.win/en/)** - Live Devpost hackathons and Kaggle competitions ranked by a transparent beginner score, with deadlines and first-timer guides
 - **[Kaggle Datasets](https://www.kaggle.com/datasets)** - Open datasets for data-driven projects
 - **[RapidAPI](https://rapidapi.com/)** - API marketplace for finding external APIs
+- **[SmartSNG.Dev Competitions](https://events.smartsng.dev/)** - Free international online software engineering and AI-agent hackathons (GENESIS and VibeHack) with open judging rubrics and verifiable diplomas
 
 ### Presentation & Demo Tools
 - **[Canva](https://www.canva.com/)** - Easy-to-use design tool for presentation templates
