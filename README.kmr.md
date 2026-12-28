@@ -64,29 +64,30 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 ### AI û Fêrbûna Makîneyê
 - **[Google Colab](https://colab.research.google.com/)** - Notebooka Jupyterê ya belaş bi piştgiriya GPUyê, ji bo prototîpkirina bilez a modelên ML
 - **[Hugging Face Transformers](https://huggingface.co/docs/transformers/)** - Modelên NLPê yên pêş-perwerdekirî, ne hewce ye ku tu ji sifirê perwerde bikî
-- **[IBM Watson AI](https://www.ibm.com/cloud/watson)** - Amûrên NLP, dîtin û zimên bi astek belaş ji bo karên bingehîn
+- **[IBM watsonx](https://www.ibm.com/watsonx)** - Platforma AIyê ya IBMê bi modelên bingehîn, NLP û amûrên dîtinê; ceribandineke belaş heye
 - **[Replicate](https://replicate.com/)** - Modelên çavkaniya vekirî bixebitîne û fine-tune bike. Modelên taybet di asta mezin de bicîh bike
-- **[RunwayML](https://runwayml.com/)** - Amûreke bê kod ji bo dîtina kompîturê, modelên AIyê ji bo wêne an vîdeoyan bi lez bicîh dike
+- **[Runway](https://runway.com/)** - Amûreke bê kod ji bo dîtina kompîturê, modelên AIyê ji bo wêne an vîdeoyan bi lez bicîh dike
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** - Modelên wêne, deng û pozîsyonê di gerokê de bê kod perwerde bike
 
 ### Amûrên Pêşdebirinê yên AIyê
 - **[Bolt](https://bolt.new/)** - Ajanê pêşdebirina webê yê bi hêza AIyê ji bo sepanên full-stack di gerokê de
-- **[Claude Code](https://docs.anthropic.com/en/docs/claude-code)** - Amûra kodnivîsînê ya ajantîk a Anthropicê ku di termînalê de dixebite
+- **[Claude Code](https://code.claude.com/docs/en/overview)** - Amûra kodnivîsînê ya ajantîk a Anthropicê ku di termînalê de dixebite
 - **[Cursor](https://www.cursor.com/)** - Hawîrdora pêşdebirinê ya entegre (IDE) bi hêza AIyê û bi taybetmendiyên pêşketî
 - **[GitHub Copilot](https://github.com/features/copilot)** - Hevkarê bernamenûsiyê yê AIyê ku temamkirinên kodê û fonksiyonên tevahî pêşniyar dike
-- **[Windsurf](https://codeium.com/windsurf)** - Edîtora kodê ya bi hêza AIyê bi temamkirin û pêşniyarên di cih de
+- **[Taskade Genesis](https://www.taskade.com/create)** - Avakera sepanan a bi AIyê ku bi yek promptê sepaneke dixebite çêdike, di cihê xebatê de ji bo proje, ajantên AIyê û otomasyonan
+- **[Windsurf](https://windsurf.com/)** - Edîtora kodê ya bi hêza AIyê bi temamkirin û pêşniyarên di cih de
 
 ### API û Çavkaniyên Daneyan
 - **[AllRatesToday](https://allratestoday.com/open-api/)** - APIya rêjeyên danûstandinê: rêjeyên referansê yên rojane yên ECByê ji bo nêzî 30 dirava bê kilît û bi CORSê çalak, rêjeyên di cih de ji bo 160+ dirava bi kilîteke belaş
-- **[CoinGecko](https://www.coingecko.com/en/api/documentation)** - Daneyên bihayê, bazarê û pêşdebir/civakî yên kriptodiravan
+- **[CoinGecko](https://docs.coingecko.com/)** - Daneyên bihayê, bazarê û pêşdebir/civakî yên kriptodiravan
 - **[CurlShot](https://curlshot.com/)** - APIya dîmenê ekranê: daxwazeke GET a tenê URLekê dike PNG, JPEG, WebP an PDF (ji bo HTMLa xav POST), plana belaş a 100 dîmenan di mehê de
 - **[Free LLM API Hub](https://freellmapihub.com/)** - Lîsteya bi dîrok û çavkanî ya 60+ APIyên LLM û AIyê yên belaş (nivîs, axaftin, OCR, embedding), li gorî bê kart û bikaranîna bazirganî tê fîltrekirin
+- **[GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)** - Transkrîptên YouTubeê wekî JSON bi demjimêran, digel lêgerîna vîdeoyan û lîsteyên vîdeoyên kanal an playlistê bi REST an MCPê, 100 krediyên belaş di tomarbûnê de
 - **[JsonPlaceholder](https://jsonplaceholder.typicode.com/)** - REST APIya serhêl a sexte ji bo prototîpkirin û testkirina bilez
 - **[Mapbox](https://www.mapbox.com/)** - Xizmeta nexşe û cîhwarê ya hêsan bi astek belaş a dilfireh
 - **[Mockaroo](https://www.mockaroo.com/)** - Heta 1,000 rêzên daneyên testê bi gelek formatan çêke <!-- trufflehog:ignore -->
-- **[Mocky](https://mocky.io/)** - Amûrek ji bo çêkirina APIyên mock ên taybet
 - **[NewsAPI](https://newsapi.org/)** - Gihîştina belaş a daneyên nûçeyên dawî ji çavkaniyên cuda
-- **[OpenAI API](https://platform.openai.com/docs/introduction)** - Modelên NLPê yên amade ji bo çêkirin û têgihîştina nivîsê
+- **[OpenAI API](https://developers.openai.com/api/docs)** - Modelên NLPê yên amade ji bo çêkirin û têgihîştina nivîsê
 - **[RapidAPI](https://rapidapi.com/)** - Bazara APIyan ji bo dîtin û testkirina bilez a APIyên derveyî
 - **[SheetDB](https://sheetdb.io/)** - Google Sheets dike REST API ji bo birêvebirina bilez a daneyên MVPyê
 - **[Swagger UI](https://swagger.io/)** - Amûrek ji bo belgekirin û testkirina otomatîk a REST APIyan
@@ -94,7 +95,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 
 ### Rastandin û Rêveberiya Bikarhêneran
 - **[Auth0](https://auth0.com/)** - Xizmeta rastandinê bi piştgiriya têketina civakî û bê şîfre
-- **[Clerk.dev](https://clerk.dev/)** - Rastandin û rêveberiya bikarhêneran a amade bi sazkirina hêsan a MVPyê
+- **[Clerk](https://clerk.com/)** - Rastandin û rêveberiya bikarhêneran a amade bi sazkirina hêsan a MVPyê
 - **[Firebase Anonymous Auth](https://firebase.google.com/docs/auth/web/anonymous-auth)** - Sazkirina bilez ji bo şopandina bikarhêneran bê qeydkirina tevahî
 - **[Firebase Auth](https://firebase.google.com/products/auth)** - Rastandina sade bi piştgiriya têketina civakî
 - **[Magic Link](https://magic.link/)** - Têketina bê şîfre bi e-nameyê, rastandina bikarhêneran bê zehmetî
@@ -113,13 +114,12 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 ### Blockchain û Web3
 - **[Alchemy](https://www.alchemy.com/)** - Platforma hêsan ji bo APIyên blockchainê û amûrên pêşdebiran
 - **[Infura](https://infura.io/)** - API ji bo girêdana bi blockchaina Ethereumê re bi danûstandinên belaş
-- **[MetaMask](https://metamask.io/)** - Pêveka gerokê ji bo rêvebirina cûzdanên blockchainê û DAppan
-- **[Moralis](https://moralis.io/)** - Backenda Web3 bi API, rastandina bikarhêneran û hilanîna daneyan
+- **[MetaMask](https://metamask.com/)** - Pêveka gerokê ji bo rêvebirina cûzdanên blockchainê û DAppan
+- **[Moralis](https://moralis.com/)** - Backenda Web3 bi API, rastandina bikarhêneran û hilanîna daneyan
 - **[Remix IDE](https://remix.ethereum.org/)** - IDEya Solidityê ya li ser gerokê ji bo smart contractan
 
 ### Pêvekên Gerokê û Amûrên Pêşdebiran
 - **[ColorZilla](https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)** - Eyedropper a pêşketî, hilbijêra rengan, çêkera gradientan
-- **[CSSViewer](https://chromewebstore.google.com/detail/cssviewer/ggfgijbpiheegefliciemofobhmofgce)** - Nîşanderê taybetmendiyên CSSê yê sade
 - **[React Developer Tools](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)** - Amûrên debugkirina Reactê ji bo Chromeê
 - **[WhatFont](https://chromewebstore.google.com/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)** - Riya herî hêsan a naskirina fontan li ser rûpelên webê
 
@@ -129,7 +129,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[HackMD](https://hackmd.io/)** - Amûra hevkariya markdownê ya di cih de ji bo belgekirinê
 - **[Idea Boost](https://ideaboost.dev/)** - Amûreke belaş a li ser gerokê ji bo tîmên hackathonê da ku ji pirsgirêkan bigihîjin ramaneke hilbijartî, bi notên zeliqokî, pirsên How Might We û dengdana bi xalan (Îngilîzî/Japonî)
 - **[Miro](https://miro.com/)** - Tabloya spî ya înteraktîf ji bo brainstorming û plansaziya dîtbarî
-- **[Notion](https://www.notion.so/)** - Cihê xebatê ji bo rêxistinkirina not, raman û karan
+- **[Notion](https://www.notion.com/)** - Cihê xebatê ji bo rêxistinkirina not, raman û karan
 - **[Slack](https://slack.com/)** - Amûra ragihandinê bi kanalan ji bo hevahengiya tîmê
 - **[Trello](https://trello.com/)** - Tabloya bi şêwaza Kanbanê ji bo şopandina karan
 
@@ -140,7 +140,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[Nmap](https://nmap.org/)** - Amûra keşfkirina torê û kontrolkirina ewlehiyê
 - **[Nuclei](https://docs.projectdiscovery.io/tools/nuclei/overview)** - Skanera qelsiyan a çavkaniya vekirî
 - **[OWASP ZAP](https://www.zaproxy.org/)** - Skanera ewlehiyê ya sepanên webê ya çavkaniya vekirî
-- **[Sqlmap](http://sqlmap.org/)** - Amûra ceribandina têketinê ji bo dîtina SQL injectionê
+- **[Sqlmap](https://sqlmap.org/)** - Amûra ceribandina têketinê ji bo dîtina SQL injectionê
 - **[Sudomy](https://github.com/Screetsec/Sudomy)** - Amûra lîstekirina subdomainan ji bo keşfê
 - **[VibeShield](https://vibe-checker.appwrite.network)** - Skanera ewlehiyê ya belaş û tenê-xwendinê ya beriya weşanê bi 116 kontrolan ji bo sepanên webê yên hackathonê, ku derketina sirran di JSa alîyê klayentê de, sernivîsên ewlehiyê û vekirîbûna Supabase/Firebase vedigire
 - **[Wfuzz](https://github.com/xmendez/wfuzz)** - Amûra CLI ya fuzz testkirina sepanên webê
@@ -153,11 +153,11 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[Google BigQuery Sandbox](https://cloud.google.com/bigquery/docs/sandbox)** - Embara daneyan a belaş bi SQLê
 - **[Kaggle Datasets](https://www.kaggle.com/datasets)** - Gihîştina komên daneyan ên vekirî ji bo MVPyên li ser bingeha daneyan
 - **[Looker Studio](https://lookerstudio.google.com/)** - Dîtbarkirina daneyan a belaş ji bo dashboardan
-- **[Pandas Profiling](https://pandas-profiling.ydata.ai/)** - Raporên analîza daneyan bi awayekî otomatîk çêke
+- **[Pandas Profiling (ydata-profiling)](https://docs.profiling.ydata.ai/)** - Raporên analîza daneyan bi awayekî otomatîk çêke
 
 ### Dîtbarkirina Daneyan
 - **[Chart.js](https://www.chartjs.org/)** - Pirtûkxaneya JavaScriptê ya sivik ji bo grafîkên frontendê
-- **[Draw.io](https://www.diagrams.net/)** - Amûra diyagraman a çavkaniya vekirî bi entegrasyona Google Driveê
+- **[Draw.io](https://www.drawio.com/)** - Amûra diyagraman a çavkaniya vekirî bi entegrasyona Google Driveê
 - **[Google Charts](https://developers.google.com/chart)** - APIyeke sade ji bo dîtbarkirina daneyan li ser malperan
 - **[Plotly](https://plotly.com/)** - Grafîkên înteraktîf ji bo dîtbarkirina daneyan bi Pythonê
 - **[Tableau Public](https://public.tableau.com/)** - Guhertoya belaş ji bo dashboardên înteraktîf û parvekirî
@@ -176,7 +176,6 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[Cloudflare Workers](https://developers.cloudflare.com/workers/)** - Hesabkirina bê server li ser edgeê
 - **[deed.page](https://deed.page/)** - Demoyeke statîk bi yek `curl` PUT li URLeke HTTPS a mayînde biweşîne, bê hesab; plana belaş, serverê MCP ji bo ajanên AIyê
 - **[GitHub Pages](https://pages.github.com/)** - Hostinga belaş ji bo malperên statîk
-- **[Glitch](https://glitch.com/)** - IDEya di gerokê de ji bo bicîhkirina sepanên Node.js di cih de
 - **[Google Cloud Functions Free Tier](https://cloud.google.com/functions/pricing)** - Fonksiyonên bê server
 - **[Netlify](https://www.netlify.com/)** - Hostinga statîk a belaş bi CI/CD ji GitHubê
 - **[Prisma Compute](https://www.prisma.io/compute)** - Sepanên TypeScriptê li kêleka Prisma Postgres host bike, 1M daxwaz di mehê de belaş
@@ -188,15 +187,15 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[APPLORE](https://applore.app/app-icon-generator)** - Derxistina belaş a îkonên sepanê di her mezinahiya iOS, Android û webê de, bê qeydkirin
 - **[Blender](https://www.blender.org/)** - Nermalava grafîkên kompîturê ya 3D a belaş û çavkaniya vekirî
 - **[Canva](https://www.canva.com/)** - Amûra sêwirandinê ya sade bi şablonan ji bo mockup û pêşkêşiyan
+- **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)** - Edîtora sêwirandina navrûyê ya belaş û xwemalî bi Rustê, bi piştgiriya .fig a herêmî, derxistina kodê ya Dev Mode bo 8 armancan û serverek MCPê bi 39 amûran ji bo ajantên kodnivîsînê (çavkanî-berdest, PolyForm Shield)
 - **[Excalidraw](https://excalidraw.com/)** - Tabloya spî ya hevbeş ji bo diyagramên bi şêwaza skêçê
 - **[Figma](https://www.figma.com/)** - Amûra sêwirandinê ya hevbeş ji bo wireframe û prototîpan
 - **[GIMP](https://www.gimp.org/)** - Edîtora wêneyan a çavkaniya vekirî, wekî Photoshopê
-- **[InVision Freehand](https://www.invisionapp.com/freehand)** - Tabloya spî ya dîjîtal ji bo brainstormingê
 - **[Kdenlive](https://kdenlive.org/)** - Edîtora vîdeoyan a çavkaniya vekirî di asta profesyonel de
 - **[LibreOffice](https://www.libreoffice.org/)** - Alternatîfa komeleya ofîsê ya belaş û çavkaniya vekirî
 - **[Pixilart](https://www.pixilart.com/)** - Sepana pixel artê ya belaş a li ser gerokê
 - **[ProtoPie](https://www.protopie.io/)** - Amûra prototîpkirinê ya hêsan ji bo mockupên înteraktîf
-- **[v0](https://v0.dev/)** - Amûreke bihêz ji bo çêkirina UI û kodê yên bi kalîte
+- **[v0](https://v0.app/)** - Amûreke bihêz ji bo çêkirina UI û kodê yên bi kalîte
 - **[Whimsical](https://whimsical.com/)** - Amûra wireframeê ya kaş-û-berde ji bo prototîpkirina bilez
 
 ### Çavkaniyên Sêwirandinê
@@ -206,10 +205,10 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 
 #### Îkon
 - **[FaviconDL](https://favicondl.com/)** - Derxera faviconan a belaş û APIya bê kilît: îkonên ICO/PNG/SVG/Apple touch ên berdest derdixe û heta ku gengaz be mezinahiya wan a resen diparêze
-- **[Geist Icons](https://geist-ui.dev/en-us/components/icons)** - Koleksiyona îkonên ku di hilberên Vercelê de tên bikaranîn
+- **[Geist Icons](https://github.com/geist-org/icons)** - Koleksiyona îkonên ku di hilberên Vercelê de tên bikaranîn
 - **[Lucide Icons](https://lucide.dev/)** - Kîta îkonan a xweşik û yekreng ji aliyê civakê ve
 - **[Phosphor Icons](https://phosphoricons.com/)** - Malbata îkonan a pirreng ji bo navrû û diyagraman
-- **[Radix Icons](https://icons.radix-ui.com/)** - Pirtûkxaneya komponentan a çavkaniya vekirî ji bo pêşdebirinê
+- **[Radix Icons](https://www.radix-ui.com/icons)** - Pirtûkxaneya komponentan a çavkaniya vekirî ji bo pêşdebirinê
 - **[SVGicons](https://svgicons.com/)** - Komên îkonên SVG yên çavkaniya vekirî bigere û pêşdîtin bike, bi SVGa kopîkirî û agahiyên lîsansê ji bo her komê
 
 #### Îlustrasyon
@@ -217,14 +216,14 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[404 Illustrations (Kapwing)](https://www.kapwing.com/404-illustrations)** - Koleksiyona bi dest hatî çêkirin ji bo rûpelên 404
 - **[Humaaans](https://www.humaaans.com)** - Îlustrasyonên mirovan ên ku dikarî tevlihev bikî
 - **[Open Peeps](https://www.openpeeps.com)** - Pirtûkxaneya îlustrasyonan a bi dest xêzkirî ya dîmenên mirovan
-- **[Popsy](https://popsy.co/illustrations)** - Koma îlustrasyonên Notionê ya belaş a herî mezin
+- **[Popsy](https://popsy.co/)** - Koma îlustrasyonên Notionê ya belaş a herî mezin
 - **[SVG Illustrations](https://lukaszadam.com/illustrations)** - Îlustrasyonên SVG yên belaş
 
 ### Pêşdebirina Frontendê
 - **[Bootstrap](https://getbootstrap.com/)** - Frameworka CSSê bi komponentên responsive yên pêş-sêwirandî
 - **[Next.js](https://nextjs.org/)** - Hêza sepanên webê yên bi kalîte ye û kapasîteyên Reactê bi kar tîne
 - **[Parcel](https://parceljs.org/)** - Bundlera bê mîheng ji bo sazkirina bilez a sepanê
-- **[React](https://reactjs.org/)** - Pirtûkxaneya JavaScriptê bi komponentên ji nû ve bikaranîbar
+- **[React](https://react.dev/)** - Pirtûkxaneya JavaScriptê bi komponentên ji nû ve bikaranîbar
 - **[SvelteKit](https://svelte.dev/)** - Frameworka bilez û sivik bi kêmtirîn boilerplate
 - **[Tailwind CSS](https://tailwindcss.com/)** - Frameworka CSSê ya li ser bingeha utilityan ji bo stîlkirina bilez
 - **[Vue.js](https://vuejs.org/)** - Frameworka sivik û ji destpêkeran re guncav ji bo UIyên dînamîk
@@ -238,7 +237,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 
 #### Motorên Lîstikan
 - **[Construct 3](https://www.construct.net/en)** - Platforma pêşdebirina lîstikan a bê kod bi asta belaş ji bo avakirina prototîpan
-- **[Game Maker Studio](https://www.yoyogames.com/gamemaker)** - GameMaker Studio 2 guhertoya herî nû û herî baş a GameMakerê ye
+- **[GameMaker](https://gamemaker.io/)** - GameMaker Studio 2 guhertoya herî nû û herî baş a GameMakerê ye
 - **[GDevelop](https://gdevelop.io/)** - Amûra çêkirina lîstikan a bê kod bi sazkirina bilez, guncav ji bo prototîpên bilez
 - **[Godot](https://godotengine.org/)** - Motora lîstikan a çavkaniya vekirî, bêkêmasî ji bo lîstikên 2D û 3D yên sivik
 - **[Heaps](https://heaps.io/)** - Motora grafîkan a cross-platform a gihîştî, ji bo lîstikên performansa bilind hatiye sêwirandin
@@ -257,7 +256,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[PyGame](https://www.pygame.org/)** - Koma modulên Pythonê ya belaş ji bo nivîsandina lîstikên vîdeoyî
 
 #### Amûrên Pêşdebirina Lîstikan
-- **[Clickteam Fusion](https://www.clickteam.com/clickteam-fusion-2-5-free-edition)** - Motora lîstikan a hêsan ji bo destpêkeran
+- **[Clickteam Fusion](https://www.clickteam.com/clickteam-fusion-2-5)** - Motora lîstikan a hêsan ji bo destpêkeran
 - **[gbdk-2020](https://github.com/gbdk-2020/gbdk-2020)** - Compilerek C, assembler, linker û komek pirtûkxane ji bo Z80
 - **[LDtk](https://ldtk.io/)** - Edîtora astan a 2D ya bilez, belaş û çavkaniya vekirî ji derhênerê Dead Cells
 - **[Tiled](https://www.mapeditor.org/)** - Edîtora astan a belaş, hêsan û nerm ji bo çêkirina nexşeyên tile ên 2D
@@ -271,7 +270,6 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[BeepBox](https://www.beepbox.co)** - Amûreke serhêl ji bo skêçkirin û parvekirina melodiyên enstrûmantal
 - **[bfxr](https://www.bfxr.net/)** - Çêkera efektên dengî ya Flash + AIR
 - **[Bosca Ceoil](https://boscaceoil.net/)** - Amûreke belaş û hêsan ji bo çêkirina muzîkê
-- **[cgMusic](http://maciej.codeminion.com/2008/05/cgmusic-computers-create-music/)** - Muzîkê bi astekê kalîteyê çêke
 - **[Famistudio](https://famistudio.org/)** - Edîtora muzîkê ya pir sade ji bo SNESê
 - **[LMMS](https://lmms.io/)** - Alternatîfa belaş û cross-platform ji bo bernameyên bazirganî yên wekî FL Studio
 - **[MuseScore](https://musescore.org/)** - Notayên muzîkê yên xweşik çêke, lê bide û çap bike
@@ -285,7 +283,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[Blender](https://www.blender.org/)** - Afirandina 3D a çavkaniya vekirî, ji bo her armancê belaş e
 - **[BulkPicTools](https://bulkpictools.com/)** - Pêvajoyera wêneyan a komî ya belaş a li ser gerokê. 1,000+ wêneyan bi carekê de biçûk bike, veguherîne (HEIC/WebP/AVIF/PNG/JPG), mezinahiyê biguherîne, birî û watermark lê zêde bike, bê barkirin, bê hesab, offline dixebite. Ji bo baştirkirina bilez a dîmenên ekranê yên demoyê û materyalên pitch deckê bêkêmasî ye.
 - **[Figma](https://www.figma.com/)** - Edîtora grafîkên vektorî ya belaş bi guherandina hevbeş
-- **[FireAlpaca](http://firealpaca.com/)** - Nermalava wênekêşiya dîjîtal a belaş ji bo Mac û Windowsê
+- **[FireAlpaca](https://firealpaca.com/)** - Nermalava wênekêşiya dîjîtal a belaş ji bo Mac û Windowsê
 - **[GIMP](https://www.gimp.org/)** - Edîtora wêneyan a belaş û çavkaniya vekirî
 - **[Inkscape](https://inkscape.org/)** - Edîtora grafîkên vektorî ya belaş û çavkaniya vekirî
 - **[Krita](https://krita.org/)** - Bernameya wênekêşiyê ya profesyonel, belaş û çavkaniya vekirî
@@ -300,10 +298,9 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 #### Çavkaniyên Reng û Sêwirandinê
 - **[Autodraw](https://www.autodraw.com/)** - Amûreke serhêl ku wêneyên placeholder ên ku hewceyê wan î pêşbînî dike
 - **[BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/)** - Edîtora fontên pixelî ya serhêl a belaş
-- **[Easy Releasy](https://jannikboysen.itch.io/easy-releasy)** - Paketa şablonan ji bo çêkirina rûpelên itch.io
+- **[Easy Releasy](https://lemoncosmos.itch.io/easy-releasy)** - Paketa şablonan ji bo çêkirina rûpelên itch.io
 - **[Flat UI Colors 2](https://flatuicolors.com/)** - 280 rengên bi dest hilbijartî, li 13 paletan parvekirî
 - **[Lospec Color Palette](https://lospec.com/palette-list)** - Koleksiyona paletan a lêgerbar ji bo pixel artê
-- **[Removebg](https://www.remove.bg/)** - Paşxanan di 5 çirkeyan de bi awayekî otomatîk rake
 - **[Smart upscaler](https://icons8.com/upscaler)** - Wêneyan bi AIyê bi awayekî otomatîk mezin û baştir bike
 - **[ZzArt](https://zzart.3d2k.com/)** - Tekstûrên HD ji bo bikaranînê di lîstikên xwe de pêş bixe
 - **[ZzSprite](https://killedbyapixel.github.io/ZzSprite/)** - Spriteên pixel artê yên piçûk bi awayekî prosedurel çêke
@@ -315,13 +312,12 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[Pomofocus](https://pomofocus.io/)** - Karan bi demjimêra pomodoroyê re dike yek
 - **[PureRef](https://www.pureref.com/)** - Bernameyeke serbixwe ya belaş ku wêneyên te yên referansê dişopîne
 - **[Toggl Track](https://toggl.com/track/)** - Şopandina demê ya belaş ji bo her awayê xebatê
-- **[TomatoTimer](https://tomato-timer.com/)** - Demjimêreke pomodoroyê ku bikaranîna wê pir hêsan e
+- **[TomatoTimer](https://www.toptal.com/project-managers/tomato-timer)** - Demjimêreke pomodoroyê ku bikaranîna wê pir hêsan e
 
 #### Hosting û Bazarkirina Lîstikan
-- **[Chronolapse](https://www.chronolapse.com/)** - Vîdeoyên xwe yên timelapse bi hêsanî çêke
 - **[DeepMotion](https://www.deepmotion.com/)** - Sepana ji nivîsê bo anîmasyona 3D û ji vîdeoyê bo anîmasyona 3D
 - **[itch.io](https://itch.io/)** - Riya sade ya parvekirina lîstikên serbixwe bi belaş li ser înternetê
-- **[Screen2Gif](https://www.screentogif.com/)** - Tomarkera ekran, webcam û sketchboardê bi derxistina gifê
+- **[ScreenToGif](https://github.com/NickeManarin/ScreenToGif)** - Tomarkera ekran, webcam û sketchboardê bi derxistina gifê
 - **[Stability.ai](https://stability.ai/)** - Ji bo modelên stable
 
 ### Generator û Parçeyên Kodê
@@ -337,7 +333,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 - **[Evernote Design](https://evernote.design/)** - Lînkên bookmarkan ên hemû-di-yekê de ji bo sêwiraneran
 - **[Saaspo](https://saaspo.com/)** - Baştirîn îlhama sêwirandina webê ya SaaSê
 - **[saasui.design](https://saasui.design/)** - Pêşangeha sêwirandinên sepanên SaaSê yên asta jor
-- **[SCRNSHTS](https://scrnshts.club/)** - Koleksiyona bi dest hilbijartî ya dîmenên ekranê yên sêwirandina app storeê
+- **[ScreensDesign (formerly SCRNSHTS)](https://screensdesign.com/store-screenshots/)** - Koleksiyona bi dest hilbijartî ya dîmenên ekranê yên sêwirandina app storeê
 - **[Unarkhive](https://unarkhive.com/)** - Lînkên hilbijartî di gelek kategoriyan de, her roj tên nûkirin
 
 ### Model/Amûr/Xizmetên LLM
@@ -367,7 +363,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 
 ### VPN û Nepenî
 - **[1.1.1.1](https://one.one.one.one)** - Çareserkera DNSê ya belaş û giştî ji Cloudflare û APNICê
-- **[BrowsecVPN](https://browsec.com/en/=and)** - Pêveka VPNê ya belaş ji bo Chrome/Mozillayê
+- **[BrowsecVPN](https://browsec.com/en/)** - Pêveka VPNê ya belaş ji bo Chrome/Mozillayê
 - **[ProtonVPN](https://protonvpn.com)** - VPNa belaş ji bo Win/Mac/Linuxê
 - **[TouchVPN](https://www.touchvpn.net)** - Pêveka VPNê ya belaş ji bo Chrome/Mozillayê
 
@@ -382,7 +378,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 ### Belgekirina Çalakiyê û Hevkarî
 - **[Coda](https://coda.io/)** - Amûra belgeyan ji bo şopandina projeyan û organîzekirina çalakiyê
 - **[HackMD](https://hackmd.io/)** - Hevkariya markdownê ya di cih de ji bo belgekirinê
-- **[Notion](https://www.notion.so/)** - Cihê xebatê yê berfireh ji bo rêxistinkirina agahiyên çalakiyê
+- **[Notion](https://www.notion.com/)** - Cihê xebatê yê berfireh ji bo rêxistinkirina agahiyên çalakiyê
 
 ### Çavkanî û Îlhama Beşdaran
 - **[Evernote Design](https://evernote.design/)** - Çavkaniyên sêwirandinê yên hilbijartî ji bo beşdaran
@@ -393,7 +389,7 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 ### Amûrên Pêşkêşkirin û Demoyê
 - **[Canva](https://www.canva.com/)** - Amûra sêwirandinê ya hêsan ji bo şablonên pêşkêşiyê
 - **[ElevenLabs](https://elevenlabs.io)** - Platforma dengî ya AIyê ji bo çêkirina axaftina realîst
-- **[Google Slides](https://www.google.com/slides/about/)** - Amûra pêşkêşiyê ya hevbeş
+- **[Google Slides](https://workspace.google.com/products/slides/)** - Amûra pêşkêşiyê ya hevbeş
 - **[LibreOffice Impress](https://www.libreoffice.org/discover/impress/)** - Amûra çêkirina pêşkêşiyan a belaş
 
 ### Rêveberî û Şopandina Projeyan
@@ -402,7 +398,6 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 
 ### Bicîhkirin û Hostinga Bilez ji bo Demoyan
 - **[GitHub Pages](https://pages.github.com/)** - Hostinga belaş ji bo demoyên projeyên statîk
-- **[Glitch](https://glitch.com/)** - Bicîhkirina bilez ji bo nîşandana zindî ya projeyan <-- Kevnbûyî
 - **[Netlify](https://www.netlify.com/)** - Hostinga hêsan bi CI/CD ji bo projeyên beşdaran
 - **[Simafri for Hackathons](https://www.simafri.com/en/free-vps-for-hackathons/)** - VPSa belaş bi SSHa root ji bo her tîmê, ji 3 roj beriya çalakiyê heta 3 roj piştî wê; amadekar serlêdanê dikin
 - **[Vercel](https://vercel.com/)** - Bicîhkirina bi yek klîkê ji bo demoyên projeyên frontendê
