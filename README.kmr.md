@@ -327,7 +327,6 @@ Amûr û çavkaniyên ku ji te re dibin alîkar ku hackathonan ava bikî, sêwir
 ### Generator û Parçeyên Kodê
 - **[bg.ibelick](https://bg.ibelick.com)** - Koleksiyona parçeyên kodê yên paşxanên nûjen
 - **[Gradiently](https://gradienty.codes)** - Çêkera gradientên Tailwindê ji bo dîmenên balkêş
-- **[Haikei](https://app.haikei.app)** - Amûreke li ser webê ji bo çêkirina materyalên sêwirandinê yên SVG yên bêhempa
 - **[Scrollbar.app](https://scrollbar.app)** - Edîtora scrollbarên CSSê ya sade
 - **[Tailwind CSS Color Generator](https://uicolors.app/create)** - Tonên rengên Tailwind CSSê çêke
 - **[Vercel OG Image Playground](https://og-playground.vercel.app)** - Wêneyên Open Graph çêke
