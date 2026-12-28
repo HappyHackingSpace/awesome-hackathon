@@ -394,6 +394,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[LibreOffice Impress](https://www.libreoffice.org/discover/impress/)** - Free presentation creation tool
 
 ### Project Management & Tracking
+- **[HackJury](https://github.com/b5x0/hackjury)** - Free, open source app to collect submissions, run judging and show a live leaderboard; self-hosted
 - **[Miro](https://miro.com/)** - Interactive whiteboard for planning and visual collaboration
 - **[Trello](https://trello.com/)** - Kanban-style boards for tracking team progress
 
