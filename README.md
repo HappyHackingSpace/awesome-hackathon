@@ -377,6 +377,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Slack](https://slack.com/)** - Organized channels for team coordination and announcements
 
 ### Event Documentation & Collaboration
+- **[BrewPage Sign-up Form](https://brewpage.app/templates/lead-form)** - Free sign-up page for workshops with name, email and a session choice; organizers read the replies in a table or CSV, no account needed
 - **[Coda](https://coda.io/)** - Document tool for project tracking and event organization
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration for documentation
 - **[Notion](https://www.notion.com/)** - Comprehensive workspace for organizing event information
