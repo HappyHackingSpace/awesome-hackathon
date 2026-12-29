@@ -392,6 +392,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[ElevenLabs](https://elevenlabs.io)** - AI audio platform for creating realistic speech
 - **[Google Slides](https://workspace.google.com/products/slides/)** - Collaborative presentation tool
 - **[LibreOffice Impress](https://www.libreoffice.org/discover/impress/)** - Free presentation creation tool
+- **[Seeli URL to Video](https://seeli.ai/url-to-video)** - Free browser-local tool to turn a live demo URL or screenshots into a 1080×1920 promo MP4 or 6-slide launch carousel with no login or watermark
 
 ### Project Management & Tracking
 - **[Miro](https://miro.com/)** - Interactive whiteboard for planning and visual collaboration
