@@ -382,6 +382,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Notion](https://www.notion.com/)** - Comprehensive workspace for organizing event information
 
 ### Participant Resources & Inspiration
+- **[AI Bounty Radar](https://aibountyradar.com)** - Daily rules-audited directory of 100+ pure-cash AI competitions, hackathons, and no-code challenges ($500+ verified cash only), ranked by prize pool and live $/entrant odds
 - **[Evernote Design](https://evernote.design/)** - Curated design resources for participants
 - **[HACKERS](https://hackers.pocketplay.win/en/)** - Live Devpost hackathons and Kaggle competitions ranked by a transparent beginner score, with deadlines and first-timer guides
 - **[Kaggle Datasets](https://www.kaggle.com/datasets)** - Open datasets for data-driven projects
