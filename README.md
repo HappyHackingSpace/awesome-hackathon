@@ -187,6 +187,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Adobe XD Free](https://www.adobe.com/products/xd.html)** - Lightweight design tool for wireframes and prototypes
 - **[APPLORE](https://applore.app/app-icon-generator)** - Free app icon export in every iOS, Android and web size, no sign-up
 - **[Blender](https://www.blender.org/)** - Free and open-source 3D computer graphics software
+- **[Can](https://can.zeeland.studio/)** - Infinite canvas workspace for organizing notes, images, and diagrams with an MCP server and React SDK
 - **[Canva](https://www.canva.com/)** - Simple design tool with templates for mockups and presentations
 - **[DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)** - Free native Rust desktop interface design editor with local .fig support, 8-target Dev Mode code export, and a 39-tool MCP server for coding agents (source-available, PolyForm Shield)
 - **[Excalidraw](https://excalidraw.com/)** - Collaborative whiteboard for sketch-style diagrams
