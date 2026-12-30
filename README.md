@@ -128,6 +128,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Coda](https://coda.io/)** - Document tool blending text and tables for project tracking
 - **[Discord](https://discord.com/)** - Voice, video, and chat communication for team discussions
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration tool for documentation
+- **[HackTrack](https://www.hack-track.tech)** - Free hackathon workspace for teams: find hackathons and teammates, test an idea, rehearse your pitch and check your submission against the event rules.
 - **[Idea Boost](https://ideaboost.dev/)** - Free browser-based tool for hackathon teams to go from problems to a chosen idea with sticky notes, How Might We questions and dot voting (English/Japanese)
 - **[Miro](https://miro.com/)** - Interactive whiteboard for brainstorming and visual planning
 - **[Notion](https://www.notion.com/)** - Workspace for organizing notes, ideas, and tasks
