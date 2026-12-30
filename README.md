@@ -116,6 +116,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Carbium](https://carbium.sh)** - Solana RPC, WebSocket and swap quote API with a free plan; quotes work without a key at 30 calls a minute per IP address
 - **[Infura](https://infura.io/)** - API for connecting to Ethereum blockchain with free transactions
 - **[MetaMask](https://metamask.com/)** - Browser extension for managing blockchain wallets and DApps
+- **[MintMe](https://www.mintme.com/)** - Create a token without code or a wallet and launch it free on the MintMe blockchain by mining in the browser for about 10 minutes; open REST API
 - **[Moralis](https://moralis.com/)** - Web3 backend with APIs, user authentication, and data storage
 - **[Remix IDE](https://remix.ethereum.org/)** - Browser-based Solidity IDE for smart contracts
 
