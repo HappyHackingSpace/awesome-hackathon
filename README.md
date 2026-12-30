@@ -80,7 +80,9 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 ### APIs & Data Sources
 - **[AllRatesToday](https://allratestoday.com/open-api/)** - Exchange rate API: daily ECB reference rates for about 30 currencies with no key and CORS enabled, real-time rates for 160+ currencies with a free key
 - **[CoinGecko](https://docs.coingecko.com/)** - Cryptocurrency price, market, and developer/social data
+- **[CoinPaprika](https://docs.coinpaprika.com/)** - Prices, market data and history for listed cryptocurrencies, no key needed to start, CORS enabled
 - **[CurlShot](https://curlshot.com/)** - Screenshot API: one GET request turns a URL into PNG, JPEG, WebP or PDF (POST for raw HTML), free plan of 100 screenshots/month
+- **[DexPaprika](https://docs.dexpaprika.com/)** - Token prices, liquidity pools and candles from decentralized exchanges on 30+ blockchains, no key needed to start (call it from a backend, CORS is off)
 - **[Free LLM API Hub](https://freellmapihub.com/)** - Dated, sourced list of 60+ free LLM and AI APIs (text, speech, OCR, embeddings), filterable by no-card and commercial use
 - **[GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)** - YouTube transcripts as JSON with timestamps, plus video search and channel or playlist video lists over REST or MCP, 100 free credits on sign-up
 - **[JsonPlaceholder](https://jsonplaceholder.typicode.com/)** - Fake online REST API for quick prototyping and testing
