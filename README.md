@@ -92,6 +92,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[SheetDB](https://sheetdb.io/)** - Turns Google Sheets into a REST API for quick MVP data handling
 - **[Swagger UI](https://swagger.io/)** - Tool for automatically documenting and testing REST APIs
 - **[Twilio](https://www.twilio.com/)** - Simple API for sending SMS and making calls, free trial with credits
+- **[YouTube Transcript Scraper (Apify)](https://apify.com/johnvc/youtubetranscripts)** - Timestamped transcripts of YouTube videos, Shorts and channels as JSON over an API or MCP; the free Apify plan covers about 1,800 videos a month
 
 ### Authentication & User Management
 - **[Auth0](https://auth0.com/)** - Authentication service with social and passwordless login support
