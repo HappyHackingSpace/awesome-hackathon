@@ -318,6 +318,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 #### Game Hosting & Marketing
 - **[DeepMotion](https://www.deepmotion.com/)** - Text to 3D animation and Video to 3D animation app
 - **[itch.io](https://itch.io/)** - Simple way to share indie games online for free
+- **[Rocket Sloth Launch](https://rocketsloth.ai/launch/submit)** - Free directory for browser games built with AI coding tools. Test the public HTTPS link while signed out before submitting it for review
 - **[ScreenToGif](https://github.com/NickeManarin/ScreenToGif)** - Screen, webcam and sketchboard recorder with gif export
 - **[Stability.ai](https://stability.ai/)** - For stable models
 
