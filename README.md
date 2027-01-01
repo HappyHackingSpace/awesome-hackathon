@@ -268,6 +268,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 #### Audio Tools
 - **[Audacity](https://www.audacityteam.org/)** - Free, open source, cross-platform audio software
+- **[Audio Visualizer Online](https://audiovisualizeronline.com/)** - Free 100% browser-local WebGL2 & WebCodecs audio visualizer, spectrum/LUFS analyzer, soundwave SVG generator, and offline DSP suite
 - **[BeepBox](https://www.beepbox.co)** - Online tool for sketching and sharing instrumental melodies
 - **[bfxr](https://www.bfxr.net/)** - Flash + AIR sound effects generator
 - **[Bosca Ceoil](https://boscaceoil.net/)** - Free, easy to use tool for creating music
