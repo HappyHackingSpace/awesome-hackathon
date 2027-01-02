@@ -182,6 +182,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 - **[Prisma Compute](https://www.prisma.io/compute)** - Host TypeScript apps next to Prisma Postgres, 1M requests/month free
 - **[Vercel](https://vercel.com/)** - One-click deployment with auto scaling and global CDN
 - **[Vercel Serverless Functions](https://vercel.com/docs/concepts/functions/serverless-functions)** - Built-in serverless functions
+- **[Zipline](https://zipline.fast/)** - Linux runners for GitHub Actions builds and tests, 12,000 vCPU-minutes/month free
 
 ### Design & UI/UX
 - **[Adobe XD Free](https://www.adobe.com/products/xd.html)** - Lightweight design tool for wireframes and prototypes
